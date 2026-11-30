@@ -1,0 +1,86 @@
+# German translation of the strings of the templates (layouts/), keyed by the English string.
+
+# Navigation bar and prize draw band
+"Big prize draw on December 11:": "Große Verlosung am 11. Dezember:"
+"10 years of subscription for wallabag.it's 10th anniversary.": "10 Jahre Abo zum 10. Geburtstag von wallabag.it."
+"See the post": "Zum Beitrag"
+
+# Hero
+"Start your free trial": "Kostenlos testen"
+"See plans from 11€ a year": "Tarife ab 11 € im Jahr"
+"Read more": "Weiterlesen"
+
+# Footer
+"All Rights Reserved": "Alle Rechte vorbehalten"
+"Legal notice": "Impressum"
+"Privacy notice": "Datenschutz"
+"Terms of use and sale": "AGB"
+"Chat with us": "Mit uns chatten"
+"Got a question?": "Eine Frage?"
+"Ask us any question": "Stell uns deine Fragen"
+
+# 404
+"Not found": "Seite nicht gefunden"
+"Oops! This page doesn't exist. Try going back to the <a href=\"%url%\">home page</a>.": "Ups! Diese Seite gibt es nicht. Zurück zur <a href=\"%url%\">Startseite</a>."
+
+# Trial band at the end of the pages
+"Try it free for 14 days": "14 Tage kostenlos testen"
+
+# Blog
+"RSS feed": "RSS-Feed"
+"All posts": "Alle Beiträge"
+"Other posts": "Weitere Beiträge"
+"Older": "Älter"
+"Newer": "Neuer"
+"Latest from the blog": "Neu im Blog"
+"Read the post": "Beitrag lesen"
+"All blog posts": "Alle Blogbeiträge"
+
+# Alternatives
+"Shut down": "Eingestellt"
+"Uncertain future": "Zukunft ungewiss"
+"Compare wallabag.it with": "wallabag.it vergleichen mit"
+"Compare": "Vergleichen"
+
+# Features page: comparison of the reading themes
+"Reading in the light theme": "Lesen im hellen Design"
+"Reading in the sepia theme": "Lesen im Sepia-Design"
+"Reading in the dark theme": "Lesen im dunklen Design"
+"Comparison slider position": "Position des Vergleichsreglers"
+"Theme to compare": "Design zum Vergleichen"
+"Sepia": "Sepia"
+"Dark": "Dunkel"
+
+# Privacy page: opt-out of the audience measurement
+"Audience measurement is not active in this browser (content blocker or script unavailable).": "Die Reichweitenmessung ist in diesem Browser nicht aktiv (Inhaltsblocker oder Skript nicht verfügbar)."
+"My visits are counted in the statistics. Untick the box to stop it.": "Meine Besuche werden in der Statistik gezählt. Entferne das Häkchen, um das zu beenden."
+"Your visits are counted, anonymously, in the website statistics.": "Deine Besuche werden anonym in der Statistik der Website gezählt."
+"Your visits are no longer counted: a cookie remembers this choice in this browser.": "Deine Besuche werden nicht mehr gezählt: Ein Cookie merkt sich diese Wahl in diesem Browser."
+
+# Structured data (JSON-LD): subscription plans
+"3 months": "3 Monate"
+"1 year": "1 Jahr"
+"Heart subscription": "Förder-Abo"
+"wallabag.it subscription with all premium features included and a 14-day free trial.": "wallabag.it-Abo mit allen Premium-Funktionen und 14 Tagen kostenlosem Test."
+
+# Dates
+"%weekday%, %month% %day%, %year%": "%weekday%, %day%. %month% %year%"
+"Monday": "Montag"
+"Tuesday": "Dienstag"
+"Wednesday": "Mittwoch"
+"Thursday": "Donnerstag"
+"Friday": "Freitag"
+"Saturday": "Samstag"
+"Sunday": "Sonntag"
+"January": "Januar"
+"February": "Februar"
+"March": "März"
+"April": "April"
+"May": "Mai"
+"June": "Juni"
+"July": "Juli"
+"August": "August"
+"September": "September"
+"October": "Oktober"
+"November": "November"
+"December": "Dezember"

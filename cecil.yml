@@ -11,7 +11,7 @@ baseurl: https://wallabag.it/
 # Open Graph image of the pages without `image` (title and site title): see themes/ogimage/README.md
 theme: [docsy, ogimage]
 
-# Languages: every URL starts with the language code (/en/, /fr/)
+# Languages: every URL starts with the language code (/en/, /fr/, /de/)
 language:
   code: en
   prefix: true
@@ -53,6 +53,41 @@ languages:
             page: open-source
           - name: Documentation
             url: https://helpdesk.wallabag.it/help/
+          - name: FAQ
+            page: faq
+  - code: de
+    name: Deutsch
+    locale: de_DE
+    config:
+      baseline: "Später lesen, in Europa gehostet"
+      description: "Speichere Artikel aus dem Web und lies sie später auf all deinen Geräten. wallabag.it ist der Open-Source-Dienst zum späteren Lesen, datenschutzfreundlich und in Europa gehostet – eine einfache Alternative zu Pocket, Instapaper und Pinboard. 14 Tage kostenlos testen, ohne Kreditkarte."
+      menus:
+        main:
+          - {id: index, enabled: false}
+          - {id: demo, name: Demo, url: /demo/, weight: 50}
+          - {id: trial, name: Kostenlos testen, url: 'https://app.wallabag.it/register/', weight: 90}
+          - {id: account, name: Mein Konto, url: 'https://app.wallabag.it', weight: 100}
+      # Footer links, German version
+      links:
+        user:
+          - name: Kontakt
+            url: mailto:helpdesk@wallabag.it
+            icon: fa fa-envelope
+          - name: Mastodon
+            url: https://fosstodon.org/@wallabagit
+            icon: fab fa-mastodon
+          - name: Dienststatus
+            url: https://status.wallabag.it
+            icon: fa fa-laptop-medical
+        developer:
+          - name: Alternativen vergleichen
+            page: alternatives
+          - name: Nachrichtenseiten mit Paywall
+            page: paywalled-sites
+          - name: Was wallabag.it finanziert
+            page: open-source
+          - name: Dokumentation
+            url: https://helpdesk.wallabag.it/help/en-gb
           - name: FAQ
             page: faq
 
@@ -211,7 +246,7 @@ pages:
 
 output:
   formats:
-    # Feed of the blog: /en/blog/index.xml, /fr/blog/index.xml
+    # Feed of the blog: /en/blog/index.xml, /fr/blog/index.xml, /de/blog/index.xml
     - name: rss
       filename: index
   pagetypeformats:
