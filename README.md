@@ -2,7 +2,7 @@
 
 Source of <https://wallabag.it>, the website of the hosted version of
 [wallabag](https://github.com/wallabag/wallabag). It is a static site built with
-[Cecil](https://cecil.app), in English (`/en/`) and in French (`/fr/`).
+[Cecil](https://cecil.app), in English (`/en/`), in French (`/fr/`) and in German (`/de/`).
 
 ## Run the site locally
 
@@ -32,11 +32,11 @@ php cecil.phar cache:clear:assets
 | Path | Content |
 | --- | --- |
 | `cecil.yml` | Configuration: languages, menus, footer links, subscription plans |
-| `pages/` | The pages, in Markdown: `name.md` in English, `name.fr.md` in French |
+| `pages/` | The pages, in Markdown: `name.md` in English, `name.fr.md` in French, `name.de.md` in German |
 | `pages/blog/` | The posts of the blog: `YYYY-MM-DD-name.md` |
 | `data/` | FAQ, testimonials and compared services (YAML, by language) |
 | `layouts/` | Twig templates: pages, blog, `partials/` (hero, blocks of the pages, header, footer) |
-| `translations/` | French translation of the strings of the templates |
+| `translations/` | French and German translations of the strings of the templates |
 | `assets/` | Processed files: Sass of the wallabag.it design (`scss/wbit/`), screenshots, logo |
 | `static/` | Files copied as they are: images, favicons, the static demo of the application |
 | `themes/docsy/` | Styles and scripts of Docsy, Bootstrap and Font Awesome (see its README) |

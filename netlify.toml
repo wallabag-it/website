@@ -43,6 +43,12 @@ CECIL_METATAGS_ROBOTS = "noindex, nofollow"
 
 [[redirects]]
   from = "/bot"
+  to = "/de/bot/"
+  status = 302
+  conditions = {Language = ["de"]}
+
+[[redirects]]
+  from = "/bot"
   to = "/en/bot/"
   status = 302
 
@@ -79,7 +85,12 @@ CECIL_METATAGS_ROBOTS = "noindex, nofollow"
   from = "/fr/blog/announcements/*"
   to = "/fr/blog/"
 
-# Page not found: the 404 pages are /en/404.html and /fr/404.html
+# Page not found: the 404 pages are /en/404.html, /fr/404.html and /de/404.html
+[[redirects]]
+  from = "/de/*"
+  to = "/de/404.html"
+  status = 404
+
 [[redirects]]
   from = "/fr/*"
   to = "/fr/404.html"

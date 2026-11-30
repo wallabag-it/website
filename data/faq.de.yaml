@@ -1,0 +1,79 @@
+# German translation of faq.yaml (same ids).
+- id: what
+  q: "Was ist wallabag.it?"
+  a: |
+    wallabag ist eine 2013 entstandene Open-Source-App zum späteren Lesen: Sie speichert den vollständigen Text von Artikeln aus dem Web, ohne Werbung und Ablenkung, damit du sie später am Computer, auf dem Smartphone, Tablet oder E-Reader lesen kannst. wallabag.it ist die gehostete Version von [wallabag](https://github.com/wallabag/wallabag), seit 2016 von seinem Entwickler betrieben: Du musst nichts installieren, deine Daten bleiben in Europa, und ein Teil deines Abos finanziert das Open-Source-Projekt.
+- id: trial-end
+  q: "Was passiert am Ende der 14-tägigen Testphase?"
+  a: |
+    Es wird nichts automatisch abgebucht: Während der Testphase fragen wir nie nach deiner Kreditkarte.
+    Wenn du wallabag.it nach den 14 Tagen weiter nutzen möchtest, wähle einfach in deinem Konto ein [Abo](https://app.wallabag.it/subscription/) aus.
+- id: trial-limits
+  q: "Gibt es während der Testphase Einschränkungen?"
+  a: |
+    Du kannst so viele Artikel speichern und lesen, wie du möchtest, auf allen Geräten.
+    Drei ressourcenintensive Funktionen sind Abonnenten vorbehalten: Speichern per E-Mail, RSS/Atom-Feeds und Importe aus anderen Diensten.
+    [Die Gründe haben wir im Blog erklärt](/de/blog/2026/06/08/einschraenkungen-fuer-testkonten-auf-wallabag-it/).
+- id: payment
+  q: "Wie kann ich bezahlen?"
+  a: |
+    Mit Kreditkarte, auf der Zahlungsseite von Stripe. Wir sehen und speichern deine Kartendaten nie.
+    Du brauchst kein Stripe-Konto: Gib einfach deine Kartendaten auf der Zahlungsseite ein.
+- id: paid-no-access
+  q: "Ich habe bezahlt, aber mein Abo wird nicht angezeigt. Was soll ich tun?"
+  a: |
+    Dein Abo wird wenige Sekunden nach der Zahlung automatisch aktiviert. Schau auf die [Abo-Seite](https://app.wallabag.it/subscription/) deines Kontos: Dort steht, bis wann dein aktuelles Abo läuft.
+    Wenn dort nach einigen Minuten immer noch kein aktives Abo angezeigt wird, bezahle bitte nicht noch einmal: Schreib an [helpdesk@wallabag.it](mailto:helpdesk@wallabag.it) und nenne die E-Mail-Adresse deines wallabag.it-Kontos und das Datum der Zahlung, dann bringen wir das in Ordnung.
+- id: renewal
+  q: "Verlängert sich mein Abo automatisch?"
+  a: |
+    Nein. Ein Abo gilt 3 Monate oder 1 Jahr, und du entscheidest am Ende der Laufzeit, ob du es verlängerst. Keine unerwartete Abbuchung von deiner Karte.
+- id: refund
+  q: "Kann ich mein Geld zurückbekommen?"
+  a: |
+    Nach EU-Verbraucherrecht hast du nach Abschluss des Abos ein 14-tägiges Widerrufsrecht: Schreib einfach an [nicolas@wallabag.it](mailto:nicolas@wallabag.it).
+    Und weil die Testphase kostenlos ist und keine Kreditkarte braucht, kannst du dich entscheiden, bevor du etwas bezahlst.
+- id: migration
+  q: "Wie wechsle ich von Pocket, Instapaper oder einem anderen Dienst?"
+  a: |
+    wallabag.it importiert deine Leseliste aus Pocket, Instapaper, Pinboard, Omnivore, Shaarli, einer anderen wallabag-Instanz oder aus jedem RSS/Atom-Feed. Tags sowie der Gelesen- und Favoritenstatus bleiben erhalten.
+    Schritt-für-Schritt-Anleitungen findest du in unserer [Wissensdatenbank](https://helpdesk.wallabag.it/help/en-gb/2-import) (auf Englisch).
+- id: export
+  q: "Kann ich meine Daten exportieren und jederzeit gehen?"
+  a: |
+    Ja, jederzeit. Du kannst deine Artikel als PDF, ePUB, mobi, JSON, CSV, txt oder HTML herunterladen. Deine Leseliste gehört dir.
+- id: empty-article
+  q: "Ein Artikel ist leer oder unvollständig. Warum?"
+  a: |
+    wallabag.it ruft die Seite von seinen eigenen Servern ab, und manche Websites blockieren das: Bot-Abwehr (Cloudflare, Anubis …), Paywalls oder Seiten, die ihren Text erst im Browser laden.
+    Am einfachsten speicherst du den Artikel mit der [Erweiterung für Firefox oder Chrome](/de/applications/): Sie sendet die Seite so, wie du sie in deinem Browser siehst, und funktioniert deshalb auch bei diesen Websites.
+    Für eine Website mit Anmeldung kannst du deine Anmeldedaten im Menü **Zugangsdaten** hinterlegen (das funktioniert nur bei einigen Websites).
+    Wenn eine Website nie funktioniert, schick den Link an [helpdesk@wallabag.it](mailto:helpdesk@wallabag.it): Manchmal können wir eine eigene Konfiguration dafür ergänzen.
+- id: paywall
+  q: "Kann ich Artikel von Nachrichtenseiten mit Paywall speichern?"
+  a: |
+    Ja, bei vielen Seiten: heise, Le Monde, Mediapart, The Economist, LWN … Hinterlege Benutzername und Passwort deines Abos einmal unter **Zugangsdaten**, und wallabag.it speichert den vollständigen Artikel. [Unterstützte Seiten ansehen](/de/paywalled-sites/).
+- id: missing-articles
+  q: "Einige meiner Artikel sind verschwunden. Was ist passiert?"
+  a: |
+    Schau zuerst ins **Archiv**: Sobald ein Artikel als gelesen markiert ist, verschwindet er aus der Liste der ungelesenen Artikel, bleibt aber in deinem Konto. Die Suche und die Liste **Alle Artikel** zeigen alles an.
+    wallabag.it löscht von sich aus nie Artikel. Eine Löschung in einer App oder Erweiterung, die mit deinem Konto verbunden ist (Android, iOS, E-Reader, App eines Drittanbieters), wird aber synchronisiert und ist endgültig.
+    Prüfe außerdem, ob du mit dem richtigen Konto angemeldet bist, falls du mehrere hast. Um sicherzugehen, kannst du [deine Artikel regelmäßig exportieren](https://app.wallabag.it/subscription/).
+- id: selfhosted
+  q: "Was ist der Unterschied zum Selbsthosten von wallabag?"
+  a: |
+    Es ist genau dieselbe Open-Source-Software, [wallabag](https://github.com/wallabag/wallabag).
+    Bei wallabag.it kümmern wir uns für dich um Server, Updates und Support, und dein Abo finanziert die Entwicklung des Projekts.
+- id: privacy
+  q: "Wo werden meine Daten gespeichert? Wie steht es um den Datenschutz?"
+  a: |
+    Alle deine Daten liegen auf Servern in Europa und fallen unter die DSGVO. Es gibt keine Werbung, und wir lesen oder verkaufen deine Daten nie.
+- id: apps
+  q: "Auf welchen Geräten kann ich meine Artikel lesen?"
+  a: |
+    Überall: im Web, mit den Apps für Android und iOS (auch offline), mit den Erweiterungen für Firefox und Chrome und sogar auf E-Readern von Kobo und PocketBook.
+    Die vollständige Liste findest du auf der [Seite mit den Anwendungen](/de/applications/).
+- id: support
+  q: "Wie erreiche ich den Support?"
+  a: |
+    Schreib an [helpdesk@wallabag.it](mailto:helpdesk@wallabag.it), durchsuche die [Wissensdatenbank](https://helpdesk.wallabag.it/help/en-gb) oder nutze den Chat unten auf dieser Website (wenn er aktiviert ist), Nicolas antwortet.
