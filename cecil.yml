@@ -49,6 +49,8 @@ languages:
             page: alternatives
           - name: Sites sur abonnement
             page: paywalled-sites
+          - name: Notre robot
+            page: bot
           - name: Ce que wallabag.it finance
             page: open-source
           - name: Documentation
@@ -84,6 +86,8 @@ languages:
             page: alternatives
           - name: Nachrichtenseiten mit Paywall
             page: paywalled-sites
+          - name: Unser Bot
+            page: bot
           - name: Was wallabag.it finanziert
             page: open-source
           - name: Dokumentation
@@ -116,6 +120,8 @@ links:
       page: alternatives
     - name: Paywalled news sites
       page: paywalled-sites
+    - name: Our bot
+      page: bot
     - name: What wallabag.it funds
       page: open-source
     - name: Documentation
