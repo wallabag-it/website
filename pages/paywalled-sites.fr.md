@@ -21,6 +21,7 @@ blocks:
       - {name: "LWN.net", site: lwn.net, country: US}
       - {name: "Le Monde", site: lemonde.fr, country: FR}
       - {name: "Le Monde diplomatique", site: monde-diplomatique.fr, country: FR}
+      - {name: "Les Jours", site: lesjours.fr, country: FR}
       - {name: "Marsactu", site: marsactu.fr, country: FR}
       - {name: "Mediacités", site: mediacites.fr, country: FR}
       - {name: "Mediapart", site: mediapart.fr, country: FR}
