@@ -2,7 +2,7 @@
 title: Nutzungs- und Verkaufsbedingungen
 slug: agb
 hero:
-  subtitle: "Letzte Aktualisierung: 8. November 2026"
+  subtitle: "Letzte Aktualisierung: 1. Januar 2027"
   color: primary
 ---
 
@@ -29,7 +29,7 @@ Der Dienst wallabag.it wird von Nicolas Lœuillet herausgegeben, Einzelunternehm
 
 SIRET: 823 678 560 00025
 
-Umsatzsteuer wird nicht erhoben, Artikel 293 B des französischen Code général des impôts.
+Umsatzsteuer wird nicht erhoben, Artikel L. 233-3 des französischen Code des impositions sur les biens et services (CIBS).
 
 Anschrift:
 
@@ -73,7 +73,7 @@ Sofern bei der Bestellung nichts anderes angegeben ist, verlängern sich wallaba
 
 ## Artikel 7: Preise
 
-Die Preise werden auf der Website zum Zeitpunkt der Bestellung in Euro angezeigt. Es sind Nettopreise: wallabag.it erhebt keine Umsatzsteuer (Umsatzsteuer wird nicht erhoben, Artikel 293 B des französischen Code général des impôts).
+Die Preise werden auf der Website zum Zeitpunkt der Bestellung in Euro angezeigt. Es sind Nettopreise: wallabag.it erhebt keine Umsatzsteuer (Umsatzsteuer wird nicht erhoben, Artikel L. 233-3 des französischen Code des impositions sur les biens et services (CIBS)).
 
 wallabag.it behält sich vor, die Preise jederzeit für die Zukunft zu ändern. Preisänderungen gelten nicht für Abos, die für ihren laufenden Zeitraum bereits bezahlt sind.
 

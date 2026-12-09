@@ -1,7 +1,7 @@
 ---
 title: Conditions générales d'utilisation et de vente
 hero:
-  subtitle: "Dernière mise à jour : 8 novembre 2026"
+  subtitle: "Dernière mise à jour : 1er janvier 2027"
   color: primary
 ---
 
@@ -26,7 +26,7 @@ Le service wallabag.it est édité par Nicolas Lœuillet, entrepreneur individue
 
 SIRET : 823 678 560 00025
 
-TVA non applicable, article 293 B du Code général des impôts.
+TVA non applicable, article L. 233-3 du code des impositions sur les biens et services (CIBS).
 
 Adresse :
 
@@ -70,7 +70,7 @@ Sauf mention contraire au moment de la commande, les abonnements wallabag.it ne 
 
 ## Article 7 : Prix
 
-Les prix sont indiqués en euros sur le site au moment de la commande. Ce sont des prix nets : wallabag.it ne facture pas de TVA (TVA non applicable, article 293 B du Code général des impôts).
+Les prix sont indiqués en euros sur le site au moment de la commande. Ce sont des prix nets : wallabag.it ne facture pas de TVA (TVA non applicable, article L. 233-3 du code des impositions sur les biens et services (CIBS)).
 
 wallabag.it se réserve le droit de modifier ses prix à tout moment pour l’avenir. Les modifications de prix ne s’appliquent pas aux abonnements déjà payés pour leur période en cours.
 

@@ -10,7 +10,7 @@ Le site wallabag.it et le service wallabag.it sont édités par Nicolas Lœuille
 
 SIRET : 823 678 560 00025
 
-TVA non applicable, article 293 B du Code général des impôts.
+TVA non applicable, article L. 233-3 du code des impositions sur les biens et services (CIBS).
 
 ### Siège social
 

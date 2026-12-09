@@ -13,7 +13,7 @@ Die Website wallabag.it und der Dienst wallabag.it werden von Nicolas Lœuillet 
 
 SIRET: 823 678 560 00025
 
-Umsatzsteuer wird nicht erhoben, Artikel 293 B des französischen Code général des impôts.
+Umsatzsteuer wird nicht erhoben, Artikel L. 233-3 des französischen Code des impositions sur les biens et services (CIBS).
 
 ### Anschrift
 
