@@ -2,7 +2,7 @@
 title: Terms of use and sale
 slug: terms
 hero:
-  subtitle: "Last updated: November 8, 2026"
+  subtitle: "Last updated: January 1, 2027"
   color: primary
 ---
 
@@ -27,7 +27,7 @@ The wallabag.it service is published by Nicolas Lœuillet, sole proprietor (entr
 
 SIRET: 823 678 560 00025
 
-VAT not applicable, article 293 B of the French General Tax Code.
+VAT not applicable, article L. 233-3 of the French Tax Code on Goods and Services (CIBS).
 
 Address:
 
@@ -71,7 +71,7 @@ Unless otherwise stated at the time of order, wallabag.it subscriptions do not r
 
 ## Article 7: Prices
 
-Prices are shown in euros on the website at the time of order. They are net prices: wallabag.it does not charge VAT (VAT not applicable, article 293 B of the French General Tax Code).
+Prices are shown in euros on the website at the time of order. They are net prices: wallabag.it does not charge VAT (VAT not applicable, article L. 233-3 of the French Tax Code on Goods and Services (CIBS)).
 
 wallabag.it reserves the right to change its prices at any time for the future. Price changes do not apply to subscriptions already paid for their current period.
 

@@ -11,7 +11,7 @@ The wallabag.it website and wallabag.it service are published by Nicolas Lœuill
 
 SIRET: 823 678 560 00025
 
-VAT not applicable, article 293 B of the French General Tax Code.
+VAT not applicable, article L. 233-3 of the French Tax Code on Goods and Services (CIBS).
 
 ### Registered address
 
