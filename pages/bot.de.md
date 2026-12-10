@@ -30,7 +30,16 @@ wallabag.it ist ein Dienst zum späteren Lesen. Wenn jemand bei uns einen Link s
 - Wenn ein Nutzer einem deiner RSS-Feeds in wallabag.it folgt, wird der Feed höchstens einmal pro Stunde geprüft.
 - Der Artikel wird nur der Person angezeigt, die ihn gespeichert hat. Wir veröffentlichen ihn nicht weiter, wir verkaufen ihn nicht, und wir trainieren damit keine KI-Modelle.
 
-Jeder Abruf wird von einem Menschen ausgelöst, wie beim Öffnen der Seite im Browser. Deshalb liest der Bot die `robots.txt` nicht.
+## robots.txt
+
+Der Bot beachtet die Regeln in der `robots.txt`, die ihn namentlich nennen. Damit er deine Website oder einen Teil davon nicht abruft:
+
+```
+User-agent: wallabag
+Disallow: /
+```
+
+Regeln für alle Bots (`User-agent: *`) gelten nicht: Sie sind für Crawler gedacht, während hier jeder Artikel von einem Menschen gespeichert wird und ein Feed nur geprüft wird, weil ein Nutzer ihm folgt.
 
 ## Warum ein eigener User-Agent
 

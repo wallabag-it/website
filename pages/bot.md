@@ -30,7 +30,16 @@ wallabag.it is a read-it-later service. When one of our users saves a link, our 
 - If a user follows one of your RSS feeds in wallabag.it, the feed is checked at most once an hour.
 - The article is only shown to the user who saved it. We don’t republish it, we don’t sell it, and we don’t use it to train AI models.
 
-Every fetch is started by a person, like opening the page in a browser. That’s why the bot doesn’t read `robots.txt`.
+## robots.txt
+
+The bot follows the `robots.txt` rules that name it. To keep it away from your site, or from a part of it:
+
+```
+User-agent: wallabag
+Disallow: /
+```
+
+Rules for all robots (`User-agent: *`) don’t apply: they are meant for crawlers, while here every article is saved by a person, and feeds are only checked because a user follows them.
 
 ## Why its own user agent
 

@@ -30,7 +30,16 @@ wallabag.it est un service de lecture différée. Quand un de nos utilisateurs e
 - Si un utilisateur suit un de vos flux RSS dans wallabag.it, le flux est consulté au plus une fois par heure.
 - L’article n’est visible que par l’utilisateur qui l’a enregistré. Nous ne le republions pas, nous ne le revendons pas et nous ne l’utilisons pas pour entraîner des modèles d’IA.
 
-Chaque récupération est lancée par une personne, comme quand on ouvre la page dans un navigateur. C’est pour ça que le robot ne lit pas le `robots.txt`.
+## robots.txt
+
+Le robot respecte les règles du `robots.txt` qui le nomment. Pour qu’il ne vienne pas sur votre site, ou sur une partie de celui-ci :
+
+```
+User-agent: wallabag
+Disallow: /
+```
+
+Les règles destinées à tous les robots (`User-agent: *`) ne s’appliquent pas : elles visent les robots d’indexation, alors qu’ici chaque article est enregistré par une personne, et un flux n’est consulté que parce qu’un utilisateur le suit.
 
 ## Pourquoi son propre User-Agent
 
