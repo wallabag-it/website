@@ -15,7 +15,7 @@ As [announced in November](/en/blog/2026/11/14/new-design-wallabag-it/), I held 
 
 **Johannah Palomo** was picked at random among the active subscriptions, and wins **10 more years of subscription** 🎉
 
-Congratulations Johannah, and thank you for letting me share your name!
+Congratulations Johannah!
 
 And to everyone else: thank you. wallabag.it has been around for 10 years thanks to your subscriptions 🦘 ❤️
 
