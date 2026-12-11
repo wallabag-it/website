@@ -26,9 +26,11 @@ The same list in JSON: [wallabag.it/bot/ips.json](https://wallabag.it/bot/ips.js
 wallabag.it is a read-it-later service. When one of our users saves a link, our server fetches the page and keeps the article text, so they can read it later, on any device.
 
 - It only fetches pages that a user asked to save. It doesn’t crawl your site and doesn’t follow links.
+- It acts on behalf of our users: each page is chosen by a person, and our server fetches it for them.
 - A user can reload an article: the page is then fetched again.
 - If a user follows one of your RSS feeds in wallabag.it, the feed is checked at most once an hour.
 - The article is only shown to the user who saved it. We don’t republish it, we don’t sell it, and we don’t use it to train AI models.
+- We keep a full copy of the article in that user’s account, with a link to the original page, until they delete it.
 
 ## robots.txt
 

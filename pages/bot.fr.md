@@ -26,9 +26,11 @@ La même liste en JSON : [wallabag.it/bot/ips.json](https://wallabag.it/bot/ips.
 wallabag.it est un service de lecture différée. Quand un de nos utilisateurs enregistre un lien, notre serveur récupère la page et garde le texte de l’article, pour qu’il puisse le lire plus tard, sur n’importe quel appareil.
 
 - Il ne récupère que les pages qu’un utilisateur a demandé d’enregistrer. Il ne parcourt pas votre site et ne suit pas les liens.
+- Il agit pour le compte de nos utilisateurs : chaque page est choisie par une personne, et notre serveur la récupère pour elle.
 - Un utilisateur peut recharger un article : la page est alors récupérée à nouveau.
 - Si un utilisateur suit un de vos flux RSS dans wallabag.it, le flux est consulté au plus une fois par heure.
 - L’article n’est visible que par l’utilisateur qui l’a enregistré. Nous ne le republions pas, nous ne le revendons pas et nous ne l’utilisons pas pour entraîner des modèles d’IA.
+- Nous gardons une copie complète de l’article dans le compte de cet utilisateur, avec un lien vers la page d’origine, jusqu’à ce qu’il la supprime.
 
 ## robots.txt
 
