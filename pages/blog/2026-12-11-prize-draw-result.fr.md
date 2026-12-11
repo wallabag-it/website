@@ -15,7 +15,7 @@ Comme [annoncé en novembre](/fr/blog/2026/11/14/nouveau-design-wallabag-it/), j
 
 C'est **Johannah Palomo** qui a été tirée au sort parmi les abonnements en cours, et qui remporte **10 ans d'abonnement en plus** 🎉
 
-Félicitations Johannah!
+Félicitations Johannah !
 
 Et pour toutes les autres personnes : merci. wallabag.it existe depuis 10 ans grâce à vos abonnements 🦘 ❤️
 
