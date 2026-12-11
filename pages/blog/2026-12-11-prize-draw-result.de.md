@@ -14,7 +14,7 @@ wie [im November angekündigt](/de/blog/2026/11/14/neues-design-wallabag-it/), h
 
 Unter den aktiven Abos wurde **Johannah Palomo** ausgelost, und sie gewinnt **10 zusätzliche Jahre Abo** 🎉
 
-Herzlichen Glückwunsch, Johannah, und danke, dass ich deinen Namen nennen darf!
+Herzlichen Glückwunsch, Johannah!
 
 Und an alle anderen: danke. Dank eurer Abos gibt es wallabag.it seit 10 Jahren 🦘 ❤️
 
