@@ -6,6 +6,7 @@ author: Nicolas Lœuillet
 description: >
   Johannah Palomo remporte 10 ans d'abonnement pour les 10 ans de wallabag.it.
 categories: ["Nouveautés"]
+preview: "/images/blog/feature-prize-draw-result.png"
 ---
 
 Bonjour à toutes et à tous,

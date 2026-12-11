@@ -5,6 +5,7 @@ date: 2026-12-11T12:00:00+01:00
 author: Nicolas Lœuillet
 description: "Johannah Palomo gewinnt zum 10. Geburtstag von wallabag.it 10 Jahre Abo."
 categories: ["News"]
+preview: "/images/blog/feature-prize-draw-result.png"
 ---
 
 Hallo zusammen,
