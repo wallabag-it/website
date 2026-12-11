@@ -26,9 +26,11 @@ Dieselbe Liste als JSON: [wallabag.it/bot/ips.json](https://wallabag.it/bot/ips.
 wallabag.it ist ein Dienst zum späteren Lesen. Wenn jemand bei uns einen Link speichert, ruft unser Server die Seite ab und behält den Text des Artikels, damit er später auf jedem Gerät gelesen werden kann.
 
 - Er ruft nur Seiten ab, die ein Nutzer speichern wollte. Er crawlt deine Website nicht und folgt keinen Links.
+- Er handelt im Auftrag unserer Nutzer: Jede Seite wird von einem Menschen ausgewählt, und unser Server ruft sie für ihn ab.
 - Ein Nutzer kann einen Artikel neu laden: Dann wird die Seite erneut abgerufen.
 - Wenn ein Nutzer einem deiner RSS-Feeds in wallabag.it folgt, wird der Feed höchstens einmal pro Stunde geprüft.
 - Der Artikel wird nur der Person angezeigt, die ihn gespeichert hat. Wir veröffentlichen ihn nicht weiter, wir verkaufen ihn nicht, und wir trainieren damit keine KI-Modelle.
+- Wir bewahren eine vollständige Kopie des Artikels im Konto dieses Nutzers auf, mit einem Link zur Originalseite, bis er sie löscht.
 
 ## robots.txt
 
