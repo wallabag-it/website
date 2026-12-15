@@ -43,6 +43,7 @@
 // on the background of their section; they scroll on small screens
 .td-box table:not(.td-initial) {
   --bs-table-bg: transparent;
+  --bs-table-striped-bg: var(--wb-accent-soft);
   display: table;
   width: auto;
   margin-left: auto;

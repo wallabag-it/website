@@ -148,6 +148,12 @@ copyright:
   authors: Nicolas Lœuillet
   from_year: 2016
 
+# Band under the navigation bar (prize draw): shown when enabled and the site is built between the two dates
+prize_band:
+  enabled: false
+  from: '2026-11-14'
+  until: '2026-12-11'
+
 # Subscription plans: single source of truth, used by the pricing page (`plan` component)
 # and the JSON-LD structured data. Prices in EUR.
 plans:
