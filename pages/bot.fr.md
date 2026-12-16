@@ -49,7 +49,13 @@ On préfère dire qui on est plutôt que se faire passer pour un navigateur. Si 
 
 ## Vous gérez un site ?
 
-- Pour que nos utilisateurs puissent enregistrer vos articles, autorisez ce User-Agent dans votre pare-feu ou votre protection anti-bots (Cloudflare, par exemple).
+- wallabag.it est un [bot vérifié par Cloudflare](https://radar.cloudflare.com/bots/directory/wallabag-it). Pour que nos utilisateurs puissent enregistrer vos articles, ne le bloquez pas dans votre protection anti-bots.
+- Si c’est le cas malgré tout, créez dans Cloudflare une règle WAF personnalisée avec l’action « Skip » :
+
+  ```
+  (cf.client.bot and http.user_agent contains "compatible; wallabag; +https://wallabag.it")
+  ```
+
 - Un article est mal extrait, ou vous préférez qu’on ne récupère pas votre site ? Écrivez à [helpdesk@wallabag.it](mailto:helpdesk@wallabag.it). On peut aussi ajuster les règles d’extraction pour votre site.
 
 wallabag est open source : le code qui récupère et extrait les articles est dans [wallabag](https://github.com/wallabag/wallabag) et [Graby](https://github.com/j0k3r/graby).

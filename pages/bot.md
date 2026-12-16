@@ -49,7 +49,13 @@ We’d rather say who we are than pretend to be a browser. If your site blocks t
 
 ## You run a website?
 
-- To let our users save your articles, allow this user agent in your firewall or bot protection (Cloudflare, for example).
+- wallabag.it is a [Cloudflare verified bot](https://radar.cloudflare.com/bots/directory/wallabag-it). To let our users save your articles, don’t block it in your bot protection.
+- If it is blocked anyway, create a WAF custom rule in Cloudflare with the “Skip” action:
+
+  ```
+  (cf.client.bot and http.user_agent contains "compatible; wallabag; +https://wallabag.it")
+  ```
+
 - An article is badly extracted, or you’d rather we didn’t fetch your site? Write to [helpdesk@wallabag.it](mailto:helpdesk@wallabag.it). We can also adjust the extraction rules for your site.
 
 wallabag is open source: the fetching and extraction code is in [wallabag](https://github.com/wallabag/wallabag) and [Graby](https://github.com/j0k3r/graby).
