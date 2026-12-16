@@ -6,6 +6,7 @@ author: Nicolas Lœuillet
 description: >
   Thanks to this verification, several websites that blocked wallabag.it work again.
 categories: ["News"]
+preview: "/images/blog/feature-cloudflare-verified-bot.png"
 ---
 
 Hi everyone,
