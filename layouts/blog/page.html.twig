@@ -11,6 +11,9 @@
                 <p class="wbit-article__lead">{{ page.description }}</p>
                 {%- endif %}
               </header>
+              {%- if page.preview|default %}
+              <img class="wbit-article__preview" src="{{ basepath ~ page.preview|trim('/', 'left') }}" width="1200" height="630" alt="">
+              {%- endif %}
               <div class="wbit-article__body">
                 {{- include('partials/content.html.twig') }}
               </div>

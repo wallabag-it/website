@@ -48,6 +48,15 @@
     line-height: 1.55;
   }
 
+  &__preview {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 2.25rem;
+    border: 1px solid var(--wb-line);
+    border-radius: .5rem;
+  }
+
   &__body {
     color: var(--wb-ink);
     font-size: 1.05rem;
